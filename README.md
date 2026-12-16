@@ -1,43 +1,34 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="M Vinay Chandra — Computer Science, Software Engineering and Artificial Intelligence" />
+<img src="assets/banner.svg" width="100%" alt="M Vinay Chandra — Building AI projects. Engineering real solutions." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Building+AI+Projects+and+Software+Solutions;Exploring+Intelligent+Systems+and+Automation;Learning+Computer+Science+Through+Projects" alt="Building AI projects and software solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=2800&amp;pause=1100&amp;color=398BC9&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Building+AI+Projects+and+Software+Solutions;Exploring+Intelligent+Systems;Engineering+Ideas+into+Practical+Products" alt="Building AI projects and software solutions" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinay-chandra-7a7776378) [![Email](https://img.shields.io/badge/Email-26354A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinaychandra123m@gmail.com)
 
 </div>
 
-## Hi, I'm Vinay.
+## Hey, I'm M Vinay Chandra.
 
-I'm a Computer Science Engineering undergraduate at **JNTUA College of Engineering, Kalikiri** (Class of 2028). I'm interested in the intersection of software engineering, artificial intelligence and automation.
+I'm a Computer Science Engineering undergraduate at **JNTUA College of Engineering, Kalikiri**, graduating in 2028. I'm particularly interested in the intersection of software engineering, artificial intelligence and intelligent automation.
 
-I'm building AI projects and exploring how models, APIs and thoughtfully designed software can work together to solve practical problems. My goal is to develop strong engineering fundamentals and turn ideas into useful, reliable products.
+What interests me most is the journey from an idea to a working product: understanding a problem, choosing the right architecture, experimenting with technologies and refining the solution until it is useful. I'm currently building AI projects while developing my computer science and software engineering foundations.
 
-### At a glance
+### Professional snapshot
 
-```yaml
-education: B.Tech — Computer Science Engineering
-institution: JNTUA College of Engineering, Kalikiri
-graduation: 2028
-building: AI projects and software solutions
-focus: AI engineering, backend development, automation
-interests: open source, emerging technology, product development
-```
+**Academic background** — B.Tech, Computer Science Engineering · JNTUA College of Engineering, Kalikiri · Class of 2028.
 
-## Building & exploring
+**Engineering direction** — AI applications, backend systems, intelligent automation and product-oriented software development.
 
-**Building** — Developing AI-driven software and exploring practical application development through independent projects.
+**Current priority** — Turning theoretical knowledge into practical experience through independent development and deliberate learning.
 
-**Learning** — Strengthening algorithms, data structures, APIs, databases and software architecture while exploring language models and AI workflows.
-
-**Open to** — Software and AI internships, technical collaboration, hackathons and opportunities to contribute to open source.
+**Open to** — Software engineering and AI internships, technical collaboration, open-source opportunities and hackathons.
 
 ---
 
-## Projects & development roadmap
+## Projects & innovation
 
-A selection of current and planned initiatives. Project cards show development status, not claims of completed products.
+An evolving portfolio of software initiatives. Each project is presented with its current status; detailed architecture, source code where appropriate, demonstrations and engineering case studies will be shared as development progresses.
 
 <p align="center">
   <img src="assets/devforge.svg" width="48%" alt="DevForge — AI and career intelligence — In development" />
@@ -50,106 +41,111 @@ A selection of current and planned initiatives. Project cards show development s
   <img src="assets/portfolio.svg" width="48%" alt="Personal Portfolio — Planned" />
 </p>
 
-Detailed documentation, architecture and demos will be shared as projects mature. [Zosto repository](https://github.com/its-vinaychandra/Zosto) is currently public.
+[Explore the Zosto repository](https://github.com/its-vinaychandra/Zosto)
 
 ---
 
-## Technical Ecosystem
+## Technical ecosystem
 
-A map of technologies I am interested in learning and applying. The categories below are **learning targets**, not a verified skills inventory.
+My technical learning spans the application stack, from programming fundamentals to AI integration and deployment. The technologies shown below are **learning and exploration targets**, not a list of verified professional skills.
 
-### Programming & Web Fundamentals
+### Programming & web fundamentals
 
-<img src="https://skillicons.dev/icons?i=c,java,python,js,html,css&perline=8" alt="C, Java, Python, JavaScript, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=c,java,python,js,html,css&amp;perline=8" alt="C, Java, Python, JavaScript, HTML, CSS" />
 
-My foundation: programming logic, problem-solving and web development.
+Building a foundation in programming logic, algorithms, problem-solving and web development.
 
-### Application Engineering
+### Frontend & backend engineering
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,fastapi,tailwind&perline=8" alt="TypeScript, React, Next.js, Node.js, Express, FastAPI, Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,fastapi,tailwind&amp;perline=8" alt="TypeScript, React, Next.js, Node.js, Express, FastAPI, Tailwind CSS" />
 
-Exploring frontend development, backend APIs, modular application architecture and end-to-end product development.
+Exploring how user interfaces, APIs and application logic work together in a maintainable software system.
 
-### Data Management
+### Data management
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis&perline=8" alt="MySQL, PostgreSQL, MongoDB, SQLite, Redis" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis&amp;perline=8" alt="MySQL, PostgreSQL, MongoDB, SQLite, Redis" />
 
-Learning relational and non-relational storage, data modeling and application-level data management.
+Interested in data modeling, relational and non-relational storage, and efficient application-level data access.
 
-### Development Tools & Infrastructure
+### Developer tools & infrastructure
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman&perline=8" alt="Git, GitHub, VS Code, Linux, Docker, Postman" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman&amp;perline=8" alt="Git, GitHub, VS Code, Linux, Docker, Postman" />
 
-Exploring version control, development environments, API testing and container-based workflows.
+Exploring version control, collaborative development, API testing and reproducible development workflows.
 
-### Cloud & DevOps — Exploration
+### Cloud & DevOps
 
-<img src="https://skillicons.dev/icons?i=aws,gcp,azure,kubernetes,githubactions,vercel&perline=8" alt="AWS, Google Cloud, Azure, Kubernetes, GitHub Actions, Vercel" />
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure,kubernetes,githubactions,vercel&amp;perline=8" alt="AWS, Google Cloud, Azure, Kubernetes, GitHub Actions, Vercel" />
 
-Interested in deployment, continuous integration, cloud infrastructure and scalable systems.
+Future learning areas include deployment, continuous integration and cloud infrastructure.
 
 ---
 
-## Artificial Intelligence & Intelligent Systems
+## Artificial intelligence & intelligent systems
 
-I am interested in the engineering behind AI applications: connecting models with software systems, designing reliable workflows and evaluating the quality of generated outputs.
+I'm interested not only in what AI models can generate, but in how engineers can turn model capabilities into reliable applications.
 
-### Model & Platform Ecosystem — Exploration
+### Model & platform ecosystem — exploration
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-17263B?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-17263B?style=flat-square&logo=googlegemini&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-17263B?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-17263B?style=flat-square) ![Qwen](https://img.shields.io/badge/Qwen-17263B?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-17263B?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-17263B?style=flat-square&logo=huggingface)
 
-### Engineering interests
+**Language models & knowledge systems** — Structured model outputs, retrieval-augmented generation, embeddings and vector search.
 
-**Generative AI & language models** — Exploring model capabilities, structured outputs and AI-powered applications.
+**Agents & automation** — Tool integration, multi-step reasoning workflows and API-driven automation.
 
-**Intelligent agents & automation** — Investigating multi-step workflows, tool integration and API-driven automation.
-
-**Knowledge systems** — Learning about retrieval-augmented generation, embeddings and vector search.
-
-**AI reliability & infrastructure** — Interested in model evaluation, grounding, provider orchestration and local inference.
+**Reliability & infrastructure** — Model evaluation, grounding, provider routing, fallback strategies and local inference.
 
 ---
 
-## Learning & Development
+## Learning & engineering development
 
-<img src="assets/learning-roadmap.svg" width="100%" alt="Learning roadmap: foundations, applications, engineering, AI systems and deployment" />
+<img src="assets/learning-roadmap.svg" width="100%" alt="Planned learning path: foundations, applications, systems, AI engineering and delivery" />
 
-**Computer Science:** Data structures and algorithms, object-oriented programming, operating systems, databases and computer networks.
+**Foundations** — Data structures, algorithms, object-oriented programming, operating systems and networks.
 
-**Software Engineering:** Backend development, REST APIs, system design, software testing, security and collaborative development.
+**Application engineering** — APIs, frontend and backend development, databases and system design.
 
-**Artificial Intelligence:** Machine learning fundamentals, LLMs, retrieval-augmented generation, AI agents and evaluation.
+**AI & delivery** — Machine learning fundamentals, model integration, testing, security and deployment.
 
-The roadmap represents my learning direction rather than completed milestones.
-
----
-
-## Research & Emerging Technologies
-
-My curiosity extends beyond application development to the technologies shaping future industries.
-
-**Intelligent computing** — Artificial intelligence, robotics and autonomous systems.
-
-**Next-generation infrastructure** — Quantum computing, semiconductors, cloud and distributed computing.
-
-**Responsible innovation** — Cybersecurity, digital privacy, technology entrepreneurship and product development.
+The roadmap is a direction for ongoing study, not a record of completed milestones.
 
 ---
 
-## How I approach engineering
+## Questions I'm exploring
 
-I aim to understand problems before choosing technologies, prioritize simplicity and maintainability, and develop software with reliability and security in mind. Testing, documentation and continuous improvement are principles I want to practice throughout my engineering journey.
+### What makes an AI application trustworthy?
+
+A convincing answer is not necessarily a correct one. I'm curious about how grounding, validation, structured outputs and evaluation can make AI systems more dependable.
+
+### How do we turn a model into a product?
+
+A model is only one part of an application. I want to understand how interfaces, APIs, data storage, error handling and automation contribute to the complete user experience.
+
+### Can smaller, local models be useful in real applications?
+
+I'm interested in the trade-offs between accuracy, cost, latency and privacy, and how open-source models and inference tools might make AI more accessible.
+
+### What technologies will shape the next generation of software?
+
+Beyond AI, I follow developments in robotics, semiconductors, quantum computing, cybersecurity and distributed systems, with a particular interest in how research becomes usable technology.
+
+---
+
+## How I want to engineer
+
+**Start with the problem, not the technology.** Understand the user's needs, then choose the simplest approach that can address them.
+
+**Make reliability part of the design.** Treat validation, testing, security and maintainability as engineering concerns rather than afterthoughts.
+
+**Learn through evidence.** Experiment, document what worked and what failed, and improve decisions as new information becomes available.
 
 ---
 
 ## Development journal
 
-I plan to share technical notes, lessons learned and project release updates here as my work progresses. [View my learning journal](LEARNING.md).
-
-### Recent public releases
+A place for technical notes, experiments and lessons learned as my projects progress. [View my learning journal →](LEARNING.md)
 
 <!-- RELEASES:START -->
-Release notes will appear here when public project releases are published and the optional update workflow is enabled.
 <!-- RELEASES:END -->
 
 ---
@@ -161,14 +157,14 @@ Release notes will appear here when public project releases are published and th
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=its-vinaychandra&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Public repository language distribution" />
 </p>
 
-[View my GitHub contributions and repositories](https://github.com/its-vinaychandra)
+[Explore my repositories and contribution activity](https://github.com/its-vinaychandra)
 
 ---
 
 ## Let's connect
 
-I'm interested in connecting with engineers and fellow students to learn, exchange ideas and collaborate on meaningful software projects.
+I'm open to learning from engineers, collaborating with fellow developers and contributing to software or AI projects through internships, open source and innovation challenges.
 
 [LinkedIn](https://www.linkedin.com/in/vinay-chandra-7a7776378) · [Email](mailto:vinaychandra123m@gmail.com) · [GitHub](https://github.com/its-vinaychandra)
 
-<img src="assets/footer.svg" width="100%" alt="Learn with curiosity. Build with purpose." />
+<img src="assets/footer.svg" width="100%" alt="Curiosity is the starting point. Engineering is the process." />
