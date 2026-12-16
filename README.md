@@ -33,11 +33,11 @@ An evolving portfolio of software initiatives. Each project is presented with it
 <p align="center">
   <img src="assets/devforge.svg" width="48%" alt="DevForge — AI and career intelligence — In development" />
   <a href="https://github.com/its-vinaychandra/Zosto"><img src="assets/zosto.svg" width="48%" alt="Zosto — Mobile application development — Existing repository" /></a><br/>
-  <img src="assets/automation.svg" width="48%" alt="AI Automation Platform — Planned" />
-  <img src="assets/saas.svg" width="48%" alt="AI SaaS Platform — Planned" /><br/>
-  <img src="assets/intelligence.svg" width="48%" alt="Global Technology Intelligence — Planned" />
-  <img src="assets/commerce.svg" width="48%" alt="AI Dropshipping System — Planned" /><br/>
-  <img src="assets/trading.svg" width="48%" alt="AI Paper Trading and Analytics — Planned" />
+  <img src="assets/novacart.svg" width="48%" alt="NovaCart — Full-stack e-commerce — Planned" />
+  <img src="assets/systemlab.svg" width="48%" alt="SystemLab — Operating systems and algorithms — Planned" /><br/>
+  <img src="assets/minidb.svg" width="48%" alt="MiniDB — Database engineering — Planned" />
+  <img src="assets/netflow.svg" width="48%" alt="NetFlow — Networking and load balancing — Planned" /><br/>
+  <img src="assets/nimbus.svg" width="48%" alt="Nimbus — Cloud and DevOps — Planned" />
   <img src="assets/portfolio.svg" width="48%" alt="Personal Portfolio — Planned" />
 </p>
 

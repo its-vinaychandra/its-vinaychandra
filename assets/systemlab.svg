@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="178" viewBox="0 0 600 178" font-family="Arial, Helvetica, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081321"/><stop offset=".6" stop-color="#0d2139"/><stop offset="1" stop-color="#153455"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#b88cff" stop-opacity="0.95"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.06"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#b88cff" stop-opacity="0.24"/><stop offset="1" stop-color="#b88cff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="178" rx="15" fill="url(#bg)"/>
+<rect x="1" y="1" width="598" height="176" rx="14" fill="none" stroke="#35516b"/>
+<rect x="18" y="19" width="4" height="140" rx="2" fill="#b88cff"/>
+<rect x="0" y="0" width="600" height="8" rx="8" fill="url(#shine)" opacity="0.9"/>
+<path d="M434 0H600V178H392Z" fill="url(#glow)" opacity="0.85"/>
+<circle cx="507" cy="86" r="58" fill="none" stroke="#b88cff" opacity=".18"/>
+<circle cx="507" cy="86" r="47" fill="none" stroke="#b88cff" stroke-dasharray="2 6" opacity=".35"/>
+<g transform="translate(507 86)" stroke="#b88cff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="-29" y="-28" width="58" height="56" rx="6"/><path d="M-29 -13h58M-17 -2h14v10h-14zM4 -2h13v10H4zM-17 16h34"/><circle cx="-20" cy="-20" r="1"/></g>
+<text x="36" y="38" font-size="12" fill="#a5b9cd" font-weight="700" letter-spacing="2">INITIATIVE / 04</text>
+<text x="36" y="78" font-size="25" fill="#f4f8ff" font-weight="700">SystemLab</text>
+<text x="36" y="106" font-size="16" fill="#c0d2e3">Operating systems &amp; algorithms</text>
+<circle cx="41" cy="143" r="4" fill="#b88cff"/>
+<text x="53" y="147" font-size="12" fill="#b88cff" font-weight="700" letter-spacing="1.1">PLANNED</text>
+</svg>
