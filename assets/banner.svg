@@ -1,1 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350"><defs><clipPath id="frame"><rect x="1" y="1" width="1198" height="348" rx="24"/></clipPath><linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFDF7"/><stop offset="1" stop-color="#F1F4FC"/></linearGradient><linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6586F4"/><stop offset="1" stop-color="#2946A9"/></linearGradient><linearGradient id="peach"><stop stop-color="#F9A983"/><stop offset="1" stop-color="#E76B55"/></linearGradient></defs><rect x="1" y="1" width="1198" height="348" rx="24" fill="url(#paper)" stroke="#D7DCE9" stroke-width="2"/><g clip-path="url(#frame)"><path d="M735 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M771 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M807 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M843 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M879 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M915 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M951 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M987 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M1023 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M1059 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M1095 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M1131 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M1167 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M1203 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M1239 0 V350" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M735 10 H1200" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M735 46 H1200" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M735 82 H1200" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M735 118 H1200" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M735 154 H1200" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M735 190 H1200" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M735 226 H1200" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M735 262 H1200" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M735 298 H1200" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M735 334 H1200" fill="none" stroke="#D9DFEC" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M1018 -65 C 1220 -55 1260 115 1128 221 C 1018 310 855 265 851 167 C 849 93 942 51 1025 89" fill="none" stroke="url(#ribbon)" stroke-width="76" stroke-linecap="round" stroke-linejoin="round" /><path d="M1271 178 C 1137 141 1108 321 981 345 C 873 367 788 286 820 208" fill="none" stroke="url(#peach)" stroke-width="46" stroke-linecap="round" stroke-linejoin="round" /><path d="M1080 -10 C 1052 44 1081 107 1169 133 C 1210 145 1239 132 1260 111" fill="none" stroke="#B7E4D5" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" /><circle cx="1011" cy="169" r="83" fill="#FFFEFA" stroke="#CFD8ED" stroke-width="1.5"/><circle cx="1011" cy="169" r="70" fill="#F8FAFF" /><text x="1011" y="186" font-family="Inter, Arial, sans-serif" font-size="48" fill="#375AC7" font-weight="800" text-anchor="middle" letter-spacing="-4">VC</text><circle cx="1093.3652150267176" cy="220.40301498655094" r="6" fill="#375AC7" stroke="#FFFDF7" stroke-width="2"/><circle cx="909.7060769543998" cy="227.66803332522915" r="5" fill="#E66A45" stroke="#FFFDF7" stroke-width="2"/><circle cx="938.8414462398154" cy="73.49710060415308" r="4" fill="#207F74" stroke="#FFFDF7" stroke-width="2"/><rect x="0" y="0" width="708" height="350" rx="0" fill="#FCFBF7" /><rect x="44" y="39" width="40" height="5" rx="2" fill="#E66A45" /><text x="99" y="47" font-family="Inter, Arial, sans-serif" font-size="15" fill="#566079" font-weight="700" letter-spacing="1.5">INDEPENDENT DEVELOPER  /  CLASS OF 2028</text><text x="44" y="121" font-family="Inter, Arial, sans-serif" font-size="68" fill="#18223C" font-weight="800" letter-spacing="-2">M Vinay</text><text x="44" y="190" font-family="Inter, Arial, sans-serif" font-size="68" fill="#18223C" font-weight="800" letter-spacing="-2">Chandra.</text><rect x="49" y="213" width="92" height="4" rx="2" fill="#375AC7" /><rect x="145" y="213" width="25" height="4" rx="2" fill="#E66A45" /><rect x="174" y="213" width="13" height="4" rx="2" fill="#207F74" /><text x="49" y="254" font-family="Inter, Arial, sans-serif" font-size="25" fill="#18223C" font-weight="600" >Building AI projects &amp; software solutions.</text><text x="49" y="290" font-family="Inter, Arial, sans-serif" font-size="18" fill="#566079" font-weight="400" >Computer Science  /  Software Engineering  /  AI</text><text x="49" y="321" font-family="Inter, Arial, sans-serif" font-size="12" fill="#566079" font-weight="600" letter-spacing="1.7">JNTUA COLLEGE OF ENGINEERING, KALIKIRI</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="374" viewBox="0 0 1200 374" font-family="Arial, Helvetica, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#07111f"/>
+    <stop offset="0.48" stop-color="#0f1f3a"/>
+    <stop offset="1" stop-color="#172a4f"/>
+  </linearGradient>
+  <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#59d4ff"/>
+    <stop offset="0.45" stop-color="#7ea5ff"/>
+    <stop offset="1" stop-color="#b084ff"/>
+  </linearGradient>
+  <linearGradient id="orb1" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#59d4ff" stop-opacity=".85"/>
+    <stop offset="1" stop-color="#7b61ff" stop-opacity=".85"/>
+  </linearGradient>
+  <linearGradient id="orb2" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#4ee3c1" stop-opacity=".85"/>
+    <stop offset="1" stop-color="#59d4ff" stop-opacity=".85"/>
+  </linearGradient>
+  <linearGradient id="spark" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#ffb56b"/>
+    <stop offset="1" stop-color="#ff7a59"/>
+  </linearGradient>
+  <radialGradient id="glowA">
+    <stop stop-color="#4fd6ff" stop-opacity="0.24"/>
+    <stop offset="1" stop-color="#4fd6ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowB">
+    <stop stop-color="#9f7cff" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#9f7cff" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#7ea5ff" stroke-opacity="0.10"/>
+  </pattern>
+</defs>
+<rect width="1200" height="374" rx="24" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="372" rx="23" fill="none" stroke="#314561"/>
+<rect x="736" y="20" width="430" height="334" rx="20" fill="url(#grid)" opacity=".9"/>
+<ellipse cx="950" cy="184" rx="280" ry="180" fill="url(#glowA)"/>
+<ellipse cx="1088" cy="108" rx="160" ry="120" fill="url(#glowB)"/>
+<path d="M54 53H122" stroke="url(#accentLine)" stroke-width="4" stroke-linecap="round"/>
+<text x="52" y="79" font-size="14" fill="#9ec2ea" font-weight="700" letter-spacing="3">ENGINEERING PROFILE / CSE 2028</text>
+<text x="50" y="144" font-size="68" fill="#f5f8ff" font-weight="700" letter-spacing="-2">M VINAY CHANDRA</text>
+<text x="52" y="190" font-size="23" fill="#d6e2f0">Computer Science / Software Engineering / Artificial Intelligence</text>
+<path d="M52 213H640" stroke="#7ea5ff" stroke-opacity=".28"/>
+<text x="52" y="248" font-size="27" fill="#ffffff" font-weight="700">Building AI projects. Engineering real solutions.</text>
+<text x="52" y="286" font-size="16" fill="#b6c8de">JNTUA College of Engineering, Kalikiri</text>
+<text x="52" y="314" font-size="13" fill="#90a8c5" letter-spacing="1.8">COMPUTER SCIENCE ENGINEERING · CLASS OF 2028</text>
+
+<g transform="translate(920 187)">
+  <circle cx="0" cy="0" r="114" fill="none" stroke="#5d79a6" stroke-opacity=".35"/>
+  <circle cx="0" cy="0" r="90" fill="none" stroke="#8aa7d0" stroke-opacity=".24" stroke-dasharray="3 7"/>
+  <circle cx="0" cy="0" r="68" fill="#0d1930" stroke="#4d678e"/>
+  <circle cx="0" cy="0" r="26" fill="#12223f" stroke="#68d0ff"/>
+  <path d="M-18 0h36M0-18v36" stroke="#66d8ff" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M-46 -34l-18 -18M46 -34l18 -18M-46 34l-18 18M46 34l18 18" stroke="#8a79ff" stroke-width="1.8" stroke-linecap="round" opacity=".8"/>
+  <circle cx="-114" cy="-24" r="6" fill="url(#orb2)"/>
+  <circle cx="-74" cy="84" r="5" fill="url(#orb1)"/>
+  <circle cx="78" cy="-88" r="6" fill="url(#orb1)"/>
+  <circle cx="122" cy="18" r="5" fill="url(#orb2)"/>
+  <circle cx="36" cy="116" r="4.5" fill="url(#spark)"/>
+</g>
+
+<g opacity=".82">
+  <path d="M748 304C814 286 842 248 878 233C930 210 972 214 1020 178C1063 147 1074 110 1138 93" fill="none" stroke="url(#accentLine)" stroke-width="2.2"/>
+  <circle cx="748" cy="304" r="4" fill="#59d4ff"/>
+  <circle cx="878" cy="233" r="4" fill="#7ea5ff"/>
+  <circle cx="1020" cy="178" r="4" fill="#b084ff"/>
+  <circle cx="1138" cy="93" r="4" fill="#ff9c6b"/>
+</g>
+</svg>

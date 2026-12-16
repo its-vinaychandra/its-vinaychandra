@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="188" viewBox="0 0 600 188"><defs></defs><rect x="1" y="1" width="598" height="186" rx="17" fill="#FBEAF0" stroke="#D7DCE6" stroke-width="1.5"/><rect x="23" y="23" width="28" height="4" rx="2" fill="#AA4D75" /><text x="60" y="30" font-family="Inter, Arial, sans-serif" font-size="12" fill="#AA4D75" font-weight="700" letter-spacing="1.6">PROJECT 07</text><text x="23" y="75" font-family="Inter, Arial, sans-serif" font-size="23" fill="#18223C" font-weight="750" letter-spacing="-.5">AI Paper Trading &amp; Analytics</text><text x="24" y="104" font-family="Inter, Arial, sans-serif" font-size="16" fill="#566079" font-weight="400" >Financial technology / simulation</text><circle cx="29" cy="146" r="4" fill="#AA4D75" /><text x="41" y="151" font-family="Inter, Arial, sans-serif" font-size="12" fill="#AA4D75" font-weight="700" letter-spacing="1">PLANNED</text><circle cx="535" cy="92" r="44" fill="#FFFFFF" opacity=".65"/><g transform="translate(497 54) scale(.83)"><path d="M13 14 V77 H82 M22 60 L38 44 51 54 72 28" fill="none" stroke="#AA4D75" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M61 28 H72 V39" fill="none" stroke="#AA4D75" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="22" y="66" width="10" height="11" rx="2" fill="#AA4D75" opacity=".25"/><rect x="40" y="59" width="10" height="18" rx="2" fill="#AA4D75" opacity=".25"/><rect x="59" y="48" width="10" height="29" rx="2" fill="#AA4D75" opacity=".25"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="178" viewBox="0 0 600 178" font-family="Arial, Helvetica, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081321"/><stop offset=".6" stop-color="#0d2139"/><stop offset="1" stop-color="#153455"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#70d59e" stop-opacity="0.95"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.06"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#70d59e" stop-opacity="0.24"/><stop offset="1" stop-color="#70d59e" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="178" rx="15" fill="url(#bg)"/>
+<rect x="1" y="1" width="598" height="176" rx="14" fill="none" stroke="#35516b"/>
+<rect x="18" y="19" width="4" height="140" rx="2" fill="#70d59e"/>
+<rect x="0" y="0" width="600" height="8" rx="8" fill="url(#shine)" opacity="0.9"/>
+<path d="M434 0H600V178H392Z" fill="url(#glow)" opacity="0.85"/>
+<circle cx="507" cy="86" r="58" fill="none" stroke="#70d59e" opacity=".18"/>
+<circle cx="507" cy="86" r="47" fill="none" stroke="#70d59e" stroke-dasharray="2 6" opacity=".35"/>
+<g transform="translate(507 86)" stroke="#70d59e" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-28 26V-20M0 26V0M28 26V-34"/><path d="M-34 26h68"/><path d="M-26 -2l17-15 14 10 19-23"/></g>
+<text x="36" y="38" font-size="12" fill="#a5b9cd" font-weight="700" letter-spacing="2">INITIATIVE / 07</text>
+<text x="36" y="78" font-size="25" fill="#f4f8ff" font-weight="700">AI Paper Trading & Analytics</text>
+<text x="36" y="106" font-size="16" fill="#c0d2e3">Financial technology</text>
+<circle cx="41" cy="143" r="4" fill="#70d59e"/>
+<text x="53" y="147" font-size="12" fill="#70d59e" font-weight="700" letter-spacing="1.1">PLANNED</text>
+</svg>
