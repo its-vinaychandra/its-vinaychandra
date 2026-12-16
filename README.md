@@ -4,17 +4,15 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=2800&amp;pause=1100&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Building+AI+and+Software+Projects;Exploring+Systems+Beyond+the+Interface;Learning+by+Building" alt="Building AI projects and software solutions" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinay-chandra-7a7776378) [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/its-vinaychandra) [![Email](https://img.shields.io/badge/Email-6B46C1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinaychandra123m@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/its-vinaychandra) [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/its-vinaychandra) [![Email](https://img.shields.io/badge/Email-6B46C1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinaychandra123m@gmail.com)
 
 </div>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/hey-i-m-m-vinay-chandra-dark.png"><img src="assets/headings/hey-i-m-m-vinay-chandra-light.png" width="306" height="38" alt="Hey, I’m M Vinay Chandra." /></picture>
 
-I’m a Computer Science Engineering undergraduate at **JNTUA College of Engineering, Kalikiri · Class of 2028**. I’m building AI and software projects while learning the systems that make them work.
+I’m a Computer Science Engineering undergraduate at **JNTUA College of Engineering, Kalikiri · Class of 2028**. I explore applied AI and software engineering by building projects, studying the systems behind them and documenting technical decisions.
 
-**The part of software that excites me most is what happens behind the interface.** A single click might trigger a network request, a database lookup and an AI inference call. I want to understand those layers well enough to build, debug and improve them myself.
-
-GitHub is my engineering workspace: a place to turn ideas into code, explore unfamiliar systems and document what I learn along the way.
+**What happens behind the interface is what interests me most:** API requests, database queries, AI inference and the engineering that makes them reliable.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/professional-snapshot-dark.png"><img src="assets/headings/professional-snapshot-light.png" width="216" height="31" alt="Professional snapshot" /></picture>
 
@@ -30,13 +28,28 @@ GitHub is my engineering workspace: a place to turn ideas into code, explore unf
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/projects-innovation-dark.png"><img src="assets/headings/projects-innovation-light.png" width="254" height="38" alt="Projects &amp; innovation" /></picture>
 
-Eight initiatives, each chosen to explore a different engineering challenge — from AI applications and mobile experiences to databases, operating systems, networking and cloud infrastructure.
+### Featured project — [Zosto](https://github.com/its-vinaychandra/Zosto)
 
-The cards show the current development status. Detailed architecture, demos and technical write-ups will be shared as the projects mature.
+**Smart Inventory & Retail Intelligence Platform** — a cross-platform engineering prototype with an Expo mobile application and an authenticated Express/MongoDB API.
+
+- Persistent inventory CRUD, batch expiry tracking and stock analytics.
+- Account-scoped data, revocable sessions, request validation and revision-aware updates.
+- Transparent, rule-based restocking recommendations (not a trained AI model).
+- Automated domain tests, MongoDB integration tests and Android bundle export passed in [CI run 9](https://github.com/its-vinaychandra/Zosto/actions/runs/49786870778).
+
+**Stack:** React Native · Expo · JavaScript · Node.js · Express · MongoDB · REST APIs · GitHub Actions
+
+[Source code](https://github.com/its-vinaychandra/Zosto) · [API reference](https://github.com/its-vinaychandra/Zosto/blob/master/docs/api.md) · [Engineering audit](https://github.com/its-vinaychandra/Zosto/blob/master/docs/engineering-audit.md)
+
+Physical-device testing and production deployment are not yet verified.
+
+### Project roadmap
+
+The cards below distinguish the existing prototype from initiatives in development or planning. Planned work is not presented as shipped software.
 
 <p align="center">
   <img src="assets/devforge.svg" width="48%" alt="DevForge — AI and career intelligence — In development" />
-  <a href="https://github.com/its-vinaychandra/Zosto"><img src="assets/zosto.svg" width="48%" alt="Zosto — Mobile application development — Existing repository" /></a><br/>
+  <a href="https://github.com/its-vinaychandra/Zosto"><img src="assets/zosto.svg" width="48%" alt="Zosto — Full-stack inventory and expiry tracking — Tested prototype" /></a><br/>
   <img src="assets/novacart.svg" width="48%" alt="NovaCart — Full-stack e-commerce — Planned" />
   <img src="assets/systemlab.svg" width="48%" alt="SystemLab — Operating systems and algorithms — Planned" /><br/>
   <img src="assets/minidb.svg" width="48%" alt="MiniDB — Database engineering — Planned" />
@@ -45,13 +58,13 @@ The cards show the current development status. Detailed architecture, demos and 
   <img src="assets/portfolio.svg" width="48%" alt="Personal Portfolio — Planned" />
 </p>
 
-[Explore the Zosto repository](https://github.com/its-vinaychandra/Zosto)
-
 ---
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/technical-ecosystem-dark.png"><img src="assets/headings/technical-ecosystem-light.png" width="254" height="38" alt="Technical ecosystem" /></picture>
 
-I’m learning the stack from the inside out: how code runs, how applications communicate, how data is stored and how software reaches users. The technologies below are **learning and exploration targets**, not claims of professional proficiency.
+**Demonstrated in Zosto:** JavaScript, React Native, Expo, Node.js, Express, MongoDB, REST APIs, Git and GitHub Actions.
+
+The wider ecosystem below represents **learning and exploration targets**, not claims of professional proficiency. The goal is to understand how applications communicate, store data and reach users.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/programming-web-fundamentals-dark.png"><img src="assets/headings/programming-web-fundamentals-light.png" width="323" height="31" alt="Programming &amp; web fundamentals" /></picture>
 
@@ -145,9 +158,9 @@ I follow developments in AI, robotics, semiconductors, quantum computing and cyb
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/development-journal-dark.png"><img src="assets/headings/development-journal-light.png" width="246" height="38" alt="Notes from the build" /></picture>
 
-The most useful part of a project is often the problem that did not go as planned. I’m using a learning journal to capture experiments, debugging lessons and the reasoning behind technical decisions.
+The engineering journal records project milestones, supporting evidence and open questions for further study.
 
-[Explore my engineering learning journal →](LEARNING.md)
+[Explore the engineering learning journal →](LEARNING.md)
 
 <!-- RELEASES:START -->
 <!-- RELEASES:END -->
@@ -171,6 +184,6 @@ I’d like to connect with people who enjoy building software and understanding 
 
 I’m open to internship opportunities and technical collaborations.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinay-chandra-7a7776378) [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/its-vinaychandra) [![Email](https://img.shields.io/badge/Email-6B46C1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinaychandra123m@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/its-vinaychandra) [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/its-vinaychandra) [![Email](https://img.shields.io/badge/Email-6B46C1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinaychandra123m@gmail.com)
 
 <img src="assets/footer.svg" width="100%" alt="Curiosity is the starting point. Engineering is the process." />
