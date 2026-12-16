@@ -13,7 +13,7 @@
 <circle cx="507" cy="86" r="47" fill="none" stroke="#70d59e" stroke-dasharray="2 6" opacity=".35"/>
 <g transform="translate(507 86)" stroke="#70d59e" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-28 26V-20M0 26V0M28 26V-34"/><path d="M-34 26h68"/><path d="M-26 -2l17-15 14 10 19-23"/></g>
 <text x="36" y="38" font-size="12" fill="#a5b9cd" font-weight="700" letter-spacing="2">INITIATIVE / 07</text>
-<text x="36" y="78" font-size="25" fill="#f4f8ff" font-weight="700">AI Paper Trading & Analytics</text>
+<text x="36" y="78" font-size="25" fill="#f4f8ff" font-weight="700">AI Paper Trading &amp; Analytics</text>
 <text x="36" y="106" font-size="16" fill="#c0d2e3">Financial technology</text>
 <circle cx="41" cy="143" r="4" fill="#70d59e"/>
 <text x="53" y="147" font-size="12" fill="#70d59e" font-weight="700" letter-spacing="1.1">PLANNED</text>

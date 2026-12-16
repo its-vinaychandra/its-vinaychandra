@@ -14,7 +14,7 @@
 <g transform="translate(507 86)" stroke="#61d0ff" stroke-width="2.2" fill="none" stroke-linecap="round"><circle r="30"/><path d="M-30 0h60M0-30c10 9 16 18 16 30s-6 21-16 30M0-30c-10 9-16 18-16 30s6 21 16 30M-21-21c11 6 20 8 42 0M-21 21c11-6 20-8 42 0"/></g>
 <text x="36" y="38" font-size="12" fill="#a5b9cd" font-weight="700" letter-spacing="2">INITIATIVE / 05</text>
 <text x="36" y="78" font-size="25" fill="#f4f8ff" font-weight="700">Global Technology Intelligence</text>
-<text x="36" y="106" font-size="16" fill="#c0d2e3">Research & data intelligence</text>
+<text x="36" y="106" font-size="16" fill="#c0d2e3">Research &amp; data intelligence</text>
 <circle cx="41" cy="143" r="4" fill="#61d0ff"/>
 <text x="53" y="147" font-size="12" fill="#61d0ff" font-weight="700" letter-spacing="1.1">PLANNED</text>
 </svg>

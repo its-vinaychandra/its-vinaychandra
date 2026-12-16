@@ -14,7 +14,7 @@
 <g transform="translate(507 86)" stroke="#57d4ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="-26" y="-26" width="52" height="52" rx="8"/><rect x="-13" y="-13" width="26" height="26" rx="4"/><path d="M-14-26v-12M0-26v-12M14-26v-12M-14 26v12M0 26v12M14 26v12M-26-14h-12M-26 0h-12M-26 14h-12M26-14h12M26 0h12M26 14h12"/></g>
 <text x="36" y="38" font-size="12" fill="#a5b9cd" font-weight="700" letter-spacing="2">INITIATIVE / 01</text>
 <text x="36" y="78" font-size="25" fill="#f4f8ff" font-weight="700">DevForge</text>
-<text x="36" y="106" font-size="16" fill="#c0d2e3">AI & career intelligence</text>
+<text x="36" y="106" font-size="16" fill="#c0d2e3">AI &amp; career intelligence</text>
 <circle cx="41" cy="143" r="4" fill="#57d4ff"/>
 <text x="53" y="147" font-size="12" fill="#57d4ff" font-weight="700" letter-spacing="1.1">IN DEVELOPMENT</text>
 </svg>
