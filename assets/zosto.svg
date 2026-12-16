@@ -14,7 +14,7 @@
 <g transform="translate(507 86)" stroke="#80b3ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="-21" y="-35" width="42" height="70" rx="8"/><path d="M-10-27h20M-8 27h16M-10-2l-7 7 7 7M10-2l7 7-7 7"/></g>
 <text x="36" y="38" font-size="12" fill="#a5b9cd" font-weight="700" letter-spacing="2">INITIATIVE / 02</text>
 <text x="36" y="78" font-size="25" fill="#f4f8ff" font-weight="700">Zosto</text>
-<text x="36" y="106" font-size="16" fill="#c0d2e3">Mobile application development</text>
+<text x="36" y="106" font-size="16" fill="#c0d2e3">Full-stack retail inventory</text>
 <circle cx="41" cy="143" r="4" fill="#80b3ff"/>
-<text x="53" y="147" font-size="12" fill="#80b3ff" font-weight="700" letter-spacing="1.1">EXISTING REPOSITORY</text>
+<text x="53" y="147" font-size="12" fill="#80b3ff" font-weight="700" letter-spacing="1.1">TESTED PROTOTYPE</text>
 </svg>
